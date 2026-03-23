@@ -1,0 +1,51 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container-body{
+    margin: 0;
+    padding: 0;
+    z-index: -5;
+
+    position: relative;
+    display: inline-block;
+    border: 2px solid green;
+    width: fit-content;
+    height: fit-content;
+    /* display: none; */
+    /* background-color: blue; */
+}
+
+.videoElement{
+    display: block;
+    top: 0;
+    left: 0;
+    /* position: "absolute"; */
+    /* object-fit: cover; */
+}
+
+.canvasElement{
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.top-video{
+    height: auto;
+    width: 720px;
+}
+
+.outDiv{
+    position: relative;
+    right: -500px;
+    width: fit-content;
+    border: 2px solid wheat;
+}
+/* .new{
+    background-color: red;
+    height: 100lvh;
+    width: 100%;
+} */
+
